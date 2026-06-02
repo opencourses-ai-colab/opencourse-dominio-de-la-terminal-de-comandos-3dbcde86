@@ -1,0 +1,33 @@
+{
+  "schema_version": "opencourses.colab.v1",
+  "course_id": "course_9dfbc71415993dbcde86",
+  "title": "Dominio de la Terminal de Comandos",
+  "source_hash": "a0f3b87c54bbaadbbefa29615cbae6d2b928c51c0cc05d6960b666411abea8a3",
+  "repo_owner": "opencourses-ai-colab",
+  "repo_name": "opencourse-dominio-de-la-terminal-de-comandos-3dbcde86",
+  "branch": "main",
+  "generated_at": "2026-06-02T15:24:57.023Z",
+  "notebooks": [
+    {
+      "unit_id": "cmpwsgf3l000536ejh3l86yna",
+      "external_unit_id": "unit-3",
+      "title": "Unidad 3 — Manipulación de Archivos de Texto",
+      "path": "notebooks/unit-3.ipynb",
+      "colab_url": "https://colab.research.google.com/github/opencourses-ai-colab/opencourse-dominio-de-la-terminal-de-comandos-3dbcde86/blob/main/notebooks/unit-3.ipynb"
+    },
+    {
+      "unit_id": "cmpwsgf3u000736ejgdpavllj",
+      "external_unit_id": "unit-4",
+      "title": "Unidad 4: Búsqueda en la Terminal",
+      "path": "notebooks/unit-4.ipynb",
+      "colab_url": "https://colab.research.google.com/github/opencourses-ai-colab/opencourse-dominio-de-la-terminal-de-comandos-3dbcde86/blob/main/notebooks/unit-4.ipynb"
+    },
+    {
+      "unit_id": "cmpwsgf4b000b36ej43ptke66",
+      "external_unit_id": "unit-6",
+      "title": "Unidad 6 — Interacción con el Sistema Operativo",
+      "path": "notebooks/unit-6.ipynb",
+      "colab_url": "https://colab.research.google.com/github/opencourses-ai-colab/opencourse-dominio-de-la-terminal-de-comandos-3dbcde86/blob/main/notebooks/unit-6.ipynb"
+    }
+  ]
+}
